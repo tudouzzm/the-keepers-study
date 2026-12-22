@@ -1,5 +1,11 @@
 # The Keeper's Study — Escape Room
 
+[![make.fun bounty](https://make.fun/badge/best-escape-room-game-20261221-1600.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600)
+![rank](https://make.fun/badge/best-escape-room-game-20261221-1600/tudouzzm/the-keepers-study/rank.svg)
+![reward](https://make.fun/badge/best-escape-room-game-20261221-1600/tudouzzm/the-keepers-study/reward.svg)
+
+Entry for the [make.fun best escape room game bounty](https://make.fun/bounty/best-escape-room-game-20261221-1600).
+
 A complete, original, single-room escape game that plays **offline in a desktop
 browser from static files**. One moonlit study, one locked door, three linked
 locks, and every clue hidden in plain sight.
